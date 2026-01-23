@@ -1,68 +1,44 @@
-# GUIA DE CONFIGURAÇÕES SITE
+	• Guia de acesso ao painel do site via CRM 
+	Link: https://drive.google.com/file/d/10zFznRRR1wmHfjxmdH2XXNCX5gwDfGyF/view?usp=drive_link
 
-> Guia rápido para clientes — como acessar e editar o painel de configurações do site.
-
-
-## Índice
-- Sobre
-- Visibilidade
-- Acessando o painel
-- Edição de páginas
-- Configurações técnicas e SEO
-- Imagens / Exemplos
-- Contribuição
-- Licença
-- Contato
-
-
-## Sobre
-Este documento é um guia simples e direto destinado a clientes para gerenciamento básico do site por meio do painel do CRM. O objetivo é explicar, em poucos passos, como acessar as áreas principais de edição e salvar alterações.
-
-
-## Visibilidade
-Este repositório/guia é público.
-
-
-## Acessando o painel
-1. No topo do CRM, clique no menu (ícone de três linhas) no canto superior esquerdo.
-2. No menu lateral, clique em **Sites**.
-3. Você será direcionado para a área de gestão do site.
-4. No menu lateral esquerdo, clique em **Conteúdo do site**.
-
-
-## Edição de páginas
-Dentro de **Conteúdo do site**, você pode editar:
-- Home
-- Sobre nós
-- Contato
-- Rodapé
-
-
-## Configurações técnicas e SEO
-5. Clique em **Tags & SEO** para ajustes técnicos e de SEO.
-6. Após qualquer alteração, clique em **Salvar** no canto inferior direito.
-
----
-
-## Imagens / Exemplos
-Ainda não foram enviadas imagens. Para adicionar imagens ao README:
-1. Coloque os arquivos de imagem na pasta do repositório (ex.: `docs/img/`).
-2. Referencie-as no README com Markdown, por exemplo:
-
-   `![Painel de Sites](docs/img/painel-sites.png)`
-
-Sugestões de nomes de arquivo: `docs/img/painel-sites-1.png`, `docs/img/painel-tags-seo.png`.
-
-Se preferir, envie as imagens aqui (ou abra uma issue com os arquivos) e eu posso incluir os caminhos no README.
-
-
-## Contribuição
-Este guia destina-se a clientes; contribuições diretas são controladas pela equipe de desenvolvimento. Para sugestões de melhoria ou correções, abra uma issue ou entre em contato com o responsável pelo site.
-
-
-## Licença
-Sem licença especificada. Se desejar adicionar uma licença (ex.: MIT, Apache-2.0), me informe e eu atualizo o README com o texto/link correspondente.
-
+	• Guia de integração com o Facebook (Em casos de erro onde o sistema apresenta falha ou não disponibiliza a opção de selecionar as páginas) 
+	1° Passo -  https://drive.google.com/file/d/1UHWzDXI4OBhkY5hpqbfWDaT2SDQV1ZzN/view?usp=sharing    
+	2° Passo -  https://drive.google.com/file/d/1DcGsgUE2EEezEMiOMMoKp8232LtWFuJY/view?usp=sharing
+	• Extra - Caso o formulário apareça como pendente, apareça - ou o cliente relate que não recebe leads 
+	Link: https://drive.google.com/file/d/1kCPq-Ce-lAdcsCAfng8ukGlgkpZXrNIj/view?usp=sharing
+	• OBS: PARA FUNCIONAR DEVE REALIZAR OS PROCEDIMENTOS EXATAMENTE COMO NOS VÍDEOS E SEGUINDO A ORDEM CORRETA ENVIADA!!!
+	
+	• Guia de configuração para assinatura no Webmail - WHM 
+	Link: https://drive.google.com/file/d/1LfqxVycG9cdURilsLloSnJVnz2DiSf4I/view?usp=drive_link
+	
+	• Guia para unificação de pessoas duplicadas no Administração de Aluguel
+	Link: https://drive.google.com/file/d/1-hf8-XuqUxFKEe7EQfXZR_wvQfDM9THu/view?usp=drive_link
+	
+	• Guia Básico de requisições API mais utilizadas - Postman
+	Link: https://hugo-8430445.postman.co/workspace/Hugo's-Workspace~f0024aeb-7f80-44e1-871a-d92cce8a7afe/request/43914711-f5275737-b2c4-47bc-9c8b-2f5109d0d830?action=share&creator=43914711
+	
+	• Guia para adição de E-mails na blacklist do WHM
+	Link: https://drive.google.com/file/d/1V3g6Fbb-xdxJYLOEbfy87hFHmfmQvavA/view?usp=drive_link
+	
+	• Guia para adicionar campos na exportação de dados para pesquisa de clientes ou imóveis
+	Link: https://drive.google.com/file/d/1M2occaMF-EkHZOW2RXc3G8CZhvxDpgVG/view?usp=drive_link 
+	
+	• Guia de ativação e configuração da integração de leads para Imóvel Web
+	Link Vídeo: https://drive.google.com/file/d/1RynYL-a9_bRCc3nByOB8iMVs3cglOgOE/view?usp=drive_link 
+	Link PDF: https://drive.google.com/file/d/1CGH7mbMFVkGg3wh1AOMu2c-EM1_adrxX/view?usp=sharing
+	
+	• Guia para cadastrar endereço na base de dados do CRM 
+	Link: https://drive.google.com/file/d/1CR0GbWQSwHKZ9fsAXY13sTWv-BmqQYyo/view?usp=drive_link 
+	
+	• Guia para gerar carga dentro do desktop para portais fora do CDN
+	Link: https://drive.google.com/file/d/1XaGOZc2oZfkyxKZYi7-88oYD4FWTLhdg/view?usp=sharing
+	
+	• Guia para custom de layout (Tornar campos obrigatórios, somente leitura ou somente leitura após preencher)
+	Link: https://drive.google.com/file/d/1bBnb4QnZ73OsHNpdOm5REoFyll7XQ09o/view?usp=sharing
+	
+	• Guia para troca de senha do Webmail (Visão do Cliente)
+	Link: https://drive.google.com/file/d/1cj7s-ojTpxriDSEVKafu3DMxgiFbzMH7/view?usp=sharing
+<img width="924" height="985" alt="image" src="https://github.com/user-attachments/assets/c7ec7b1c-5bd0-4c16-a0d3-00f1ce125f7b" />
 
 ## Contato
 - GitHub: https://github.com/021Hugoo
@@ -71,4 +47,3 @@ Sem licença especificada. Se desejar adicionar uma licença (ex.: MIT, Apache-2
 
 ---
 
-*Este guia é voltado para operações básicas e edição de conteúdo pelo cliente. Para alterações estruturais, integração ou correções técnicas, contate a equipe técnica.*
